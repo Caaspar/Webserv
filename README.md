@@ -1,6 +1,6 @@
 # Webserv
 
-Webserv est une implémentation légère d’un serveur HTTP écrit en C++, conçue pour respecter les spécifications essentielles du protocole HTTP/1.1.
+Webserv est une implémentation d’un serveur HTTP écrit en C++, conçue pour respecter les spécifications essentielles du protocole HTTP/1.1.
 Il gère plusieurs connexions simultanées sans threading, en s’appuyant exclusivement sur un modèle basé sur la multiplexation d’évènements
 
 ## Fonctionnalités
